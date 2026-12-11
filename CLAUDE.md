@@ -18,7 +18,7 @@ Python >=3.10, Poetry, XGBoost >=1.7,<3.0, scikit-learn, src/ layout
 - `src/simtrademl/core/utils/metrics.py` → IC, Rank IC, ICIR, quantile returns, direction accuracy
 
 ## Rules
-- XGBoost 版本：本框架 >=1.7,<3.0 / PTrade 生产 0.90 / macOS ARM64 3.2.0（API 兼容）
+- XGBoost 版本：本框架 `>=1.7,<3.0`（`poetry.lock` 锁定 **1.7.4**）/ PTrade 生产 0.90（API 兼容）
 - .ptp 文件格式包含模型 + scaler + 元数据，SimTradeLab 和 PTrade 通用
 - FeatureRegistry 使用装饰器模式，新增指标需在 technical.py 注册
 
@@ -29,7 +29,7 @@ Python >=3.10, Poetry, XGBoost >=1.7,<3.0, scikit-learn, src/ layout
 <!-- gitnexus:start -->
 # GitNexus — Code Intelligence
 
-This project is indexed by GitNexus as **SimTradeML** (981 symbols, 1627 relationships, 38 execution flows).
+This project is indexed by GitNexus as **SimTradeML**（统计数字随重建变化，以 `.gitnexus/meta.json` 现值为准）。
 
 > Index stale? Run `node .gitnexus/run.cjs analyze --index-only` from the project root — it auto-selects an available runner. No `.gitnexus/run.cjs` yet? Bootstrap with `npx`, `bunx`, or `pnpm dlx` — e.g. `bunx gitnexus@latest analyze` (npm 11 npx crash; #1939).
 

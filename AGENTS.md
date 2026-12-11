@@ -33,7 +33,7 @@ ML 框架 v0.2.0，训练 XGBoost 预测模型，打包为 .ptp 文件部署到 
 ## 规则
 
 ### 模型版本兼容
-- XGBoost 版本：本框架 >=1.7,<3.0 / PTrade 生产 0.90 / macOS ARM64 3.2.0（API 兼容）
+- XGBoost 版本：本框架 `>=1.7,<3.0`（`poetry.lock` 锁定 **1.7.4**）/ PTrade 生产 0.90（API 兼容）
 - .ptp 文件格式包含模型 + scaler + 元数据，SimTradeLab 和 PTrade 通用
 - 加载时检查 XGBoost 版本兼容性，必要时回退
 
@@ -60,7 +60,7 @@ ML 框架 v0.2.0，训练 XGBoost 预测模型，打包为 .ptp 文件部署到 
 <!-- gitnexus:start -->
 # GitNexus — Code Intelligence
 
-This project is indexed by GitNexus as **SimTradeML** (981 symbols, 1627 relationships, 38 execution flows).
+This project is indexed by GitNexus as **SimTradeML**（统计数字随重建变化，以 `.gitnexus/meta.json` 现值为准）。
 
 > Index stale? Run `node .gitnexus/run.cjs analyze --index-only` from the project root — it auto-selects an available runner. No `.gitnexus/run.cjs` yet? Bootstrap with `npx`, `bunx`, or `pnpm dlx` — e.g. `bunx gitnexus@latest analyze` (npm 11 npx crash; #1939).
 
