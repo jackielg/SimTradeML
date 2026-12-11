@@ -218,3 +218,11 @@ CLAUDE*.md
 *.pkl
 *.ptp
 .gitnexus
+
+# 跨平台系统垃圾（SimTradeLab 同款，2026-12-11 补齐）
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+__pycache__/
+*.py[cod]
