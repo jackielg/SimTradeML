@@ -1,5 +1,7 @@
 # AGENTS.md — SimTradeML
 
+> 核验: 2026-12-11 | 权威范围: ML 框架仓库级唯一权威 | 保鲜规则: SimTradeLab/docs/Orca 五角色协作手册.md §13.11
+
 ## 定位
 ML 框架 v0.2.0，训练 XGBoost 预测模型，打包为 .ptp 文件部署到 SimTradeLab 和 PTrade 实盘。
 从 SimTradeLab 读数据 → 训练模型 → 产出 .ptp 部署包。
@@ -44,7 +46,7 @@ ML 框架 v0.2.0，训练 XGBoost 预测模型，打包为 .ptp 文件部署到 
 
 ### 跨项目契约
 - `SimTradeLabDataSource` 是 SimTradeLab 数据消费的官方入口
-- .ptp 部署包格式必须与 SimTradeLab `ptrade/model_loader.py` 兼容
+- .ptp 部署包格式由本仓库 `src/simtrademl/core/models/package.py` 定义（`PTradeModelPackage`）；SimTradeLab 侧无专用 loader（2026-12-11 实测），使用方按该 API 读取
 - 训练样本股由 SimTradeLab 策略目录提供（如 `SimTradeLab/strategies/<name>/`）
 
 ### 评估标准
@@ -54,7 +56,6 @@ ML 框架 v0.2.0，训练 XGBoost 预测模型，打包为 .ptp 文件部署到 
 
 ## Out of Scope
 - 🚫 永远不要推送到 upstream (kay-ou) 仓库
-- 不自动推送到远程仓库（需用户确认后才能 push origin）
 
 
 <!-- gitnexus:start -->
