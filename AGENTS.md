@@ -1,6 +1,6 @@
 # AGENTS.md — SimTradeML
 
-> 核验: 2026-12-11 | 权威范围: ML 框架仓库级唯一权威 | 保鲜规则: SimTradeLab/docs/Orca 五角色协作手册.md §13.11
+> 核验: 2026-12-11 | 权威范围: ML 框架仓库级唯一权威 | 保鲜规则: SimTradeLab/docs/Orca_五角色协作手册.md §13.11
 
 ## 定位
 ML 框架 v0.2.0，训练 XGBoost 预测模型，打包为 .ptp 文件部署到 SimTradeLab 和 PTrade 实盘。
