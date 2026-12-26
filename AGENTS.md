@@ -2,6 +2,8 @@
 
 > 核验: 2026-12-11 | 权威范围: ML 框架仓库级唯一权威 | 保鲜规则: SimTradeLab/docs/Orca_五角色协作手册.md §13.11
 
+> 批量删除 `log/png/csv/md` 前，必须按根目录 `PtradeProjects/AGENTS.md`「批量清理白名单与引用扫描」执行运行期引用扫描、非 git 运行/治理入口清点与引用完整性核对；本仓的 `AGENTS.md`、`CLAUDE.md`、`README*.md` 与 `docs/` 下的设计、约束文档永不按扩展名批量删除。
+
 ## 定位
 ML 框架 v0.2.0，训练 XGBoost 预测模型，打包为 .ptp 文件部署到 SimTradeLab 和 PTrade 实盘。
 从 SimTradeLab 读数据 → 训练模型 → 产出 .ptp 部署包。
